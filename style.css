@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f6;
+}
+
+/* container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* título  */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #be185d;
+}
+
+/* subtítulo */
+.sub {
+  color: #9d174d;
+  margin-bottom: 25px;
+}
+
+/* BOX=CAIXAS  */
+.box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #fbcfe8;
+}
+
+/* A LINHA DOS INPUTS*/
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.row input {
+  flex: 1;
+}
+
+/* INPUTS */
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #f9a8d4;
+  width: 100%;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ec4899;
+}
+
+/* O BOTAO */
+button {
+  background: #ec4899;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #db2777;
+}
+
+/* LISTA */
+.lista-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #fbcfe8;
+  color: #831843;
+}
+
+
+.total-box {
+  background: linear-gradient(90deg, #e0a0c1, #ec4899);
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-box h2 {
+  font-size: 30px;
+}
