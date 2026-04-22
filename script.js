@@ -40,7 +40,9 @@ function atualizarLista() {
       <span>${t.nome}</span>
       <span>${t.horas}h</span>
       <span>R$ ${t.valor.toFixed(2)}</span>
-      <button onclick="remover(${index})">🗑️</button>
+      <button onclick="remover(${index})">
+      <img src= "imagens/lixeira.png"  width="15" height="15">
+      </button>
     `;
 
     lista.appendChild(div);

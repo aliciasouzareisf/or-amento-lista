@@ -22,13 +22,9 @@ h1 {
   font-size: 40px;
   margin-bottom: 10px;
   color: #be185d;
+  text-align: center;
 }
 
-/* subtítulo */
-.sub {
-  color: #9d174d;
-  margin-bottom: 25px;
-}
 
 /* BOX=CAIXAS  */
 .box {
@@ -100,4 +96,11 @@ button:hover {
 
 .total-box h2 {
   font-size: 30px;
+}
+
+.tab-icone{
+  width: 25px;
+  height: 25px;
+  align-items: center;
+  display: inline-flex;
 }
