@@ -9,14 +9,12 @@ body {
   background: #fff0f6;
 }
 
-/* container */
 .container {
   width: 90%;
   max-width: 1200px;
   margin: 40px auto;
 }
 
-/* título  */
 h1 {
   font-family: 'Playfair Display', serif;
   font-size: 40px;
@@ -25,8 +23,6 @@ h1 {
   text-align: center;
 }
 
-
-/* BOX=CAIXAS  */
 .box {
   background: #ffffff;
   padding: 20px;
@@ -35,18 +31,17 @@ h1 {
   border: 1px solid #fbcfe8;
 }
 
-/* A LINHA DOS INPUTS*/
 .row {
   display: flex;
   gap: 15px;
 }
 
-.row input {
+.row input,
+.row select {
   flex: 1;
 }
 
-/* INPUTS */
-input {
+input, select {
   padding: 12px;
   border-radius: 10px;
   border: 1px solid #f9a8d4;
@@ -54,11 +49,10 @@ input {
   outline: none;
 }
 
-input:focus {
+input:focus, select:focus {
   border-color: #ec4899;
 }
 
-/* O BOTAO */
 button {
   background: #ec4899;
   color: white;
@@ -74,15 +68,14 @@ button:hover {
   background: #db2777;
 }
 
-/* LISTA */
 .lista-item {
   display: flex;
   justify-content: space-between;
   padding: 12px 0;
   border-bottom: 1px solid #fbcfe8;
   color: #831843;
+  gap: 10px;
 }
-
 
 .total-box {
   background: linear-gradient(90deg, #e0a0c1, #ec4899);
@@ -92,15 +85,4 @@ button:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-}
-
-.total-box h2 {
-  font-size: 30px;
-}
-
-.tab-icone{
-  width: 25px;
-  height: 25px;
-  align-items: center;
-  display: inline-flex;
 }

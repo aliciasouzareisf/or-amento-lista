@@ -4,24 +4,32 @@ function adicionarTarefa() {
   let nome = document.getElementById("nome").value;
   let horas = parseFloat(document.getElementById("horas").value);
   let valorHora = parseFloat(document.getElementById("valorHora").value);
+  let urgencia = parseFloat(document.getElementById("urgencia").value);
 
   if (!nome || isNaN(horas) || horas <= 0) {
     alert("Preencha corretamente!");
     return;
   }
 
-  let valor = horas * valorHora;
+  let valor = horas * valorHora * urgencia;
 
   tarefas.push({
     nome,
     horas,
-    valor
+    valor,
+    urgencia
   });
 
   document.getElementById("nome").value = "";
   document.getElementById("horas").value = "";
 
   atualizarLista();
+}
+
+function getTextoUrgencia(u) {
+  if (u === 1) return "Normal";
+  if (u === 1.2) return "Urgente";
+  return "Muita urgência";
 }
 
 function atualizarLista() {
@@ -39,10 +47,9 @@ function atualizarLista() {
     div.innerHTML = `
       <span>${t.nome}</span>
       <span>${t.horas}h</span>
+      <span>${getTextoUrgencia(t.urgencia)}</span>
       <span>R$ ${t.valor.toFixed(2)}</span>
-      <button onclick="remover(${index})">
-      <img src= "imagens/lixeira.png"  width="15" height="15">
-      </button>
+      <button onclick="remover(${index})"><img src="imagens/lixeira.png" width="16" height="16"></button>
     `;
 
     lista.appendChild(div);
@@ -73,6 +80,7 @@ function mostrarOrcamento() {
     item.innerHTML = `
       <span>${t.nome}</span>
       <span>${t.horas}h</span>
+      <span>${getTextoUrgencia(t.urgencia)}</span>
       <span>R$ ${t.valor.toFixed(2)}</span>
     `;
 

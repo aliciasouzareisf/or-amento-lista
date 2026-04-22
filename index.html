@@ -2,7 +2,7 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
-  <title>Lista de Tarefas</title>
+  <title>Orçamento de tarefas</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -10,32 +10,35 @@
 <div class="container">
   <h1>Orçamento de tarefas</h1>
   
-
-  <!--VALOR DA HORA-->
   <div class="box">
     <h3>Valor por Hora</h3>
     <input type="number" id="valorHora" value="50">
   </div>
 
-  <!-- adicionar tarefa -->
   <div class="box">
     <h3>Adicionar Nova Tarefa</h3>
 
     <div class="row">
       <input type="text" id="nome" placeholder="Nome da tarefa">
       <input type="number" id="horas" placeholder="Horas">
+
+      <select id="urgencia">
+        <option value="1">Sem urgência</option>
+        <option value="1.2">Urgente (+20%)</option>
+        <option value="1.5">Muita urgência (+50%)</option>
+      </select>
     </div>
 
     <button onclick="adicionarTarefa()">Adicionar Tarefa</button>
   </div>
 
-  <!-- lista -->
+  <!-- LISTA -->
   <div class="box">
     <h3>Tarefas do Projeto</h3>
     <div id="lista"></div>
   </div>
 
-  <!-- total -->
+  <!-- TOTAL -->
   <div class="total-box">
     <div>
       <p>Total do Projeto</p>
@@ -45,10 +48,9 @@
     <button onclick="mostrarOrcamento()">Ver Orçamento total</button>
   </div>
 
-  <!-- ORÇAMENTO- QUANDO A GENTE CLICA NO BOTAO -->
+  <!-- ORÇAMENTO -->
   <div id="orcamento" class="box" style="display: none;">
     <h2>Orçamento do Projeto</h2>
-    <link rel="stylesheet" href="style.css">
 
     <div id="listaOrcamento"></div>
 
